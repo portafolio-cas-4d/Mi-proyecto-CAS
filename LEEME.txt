@@ -1,0 +1,13 @@
+PORTAFOLIO CAS — CÓMO USAR ESTA CARPETA
+
+- index.html es la portada general del aula. No presenta proyectos individuales.
+- proyectos/index.html recopila los proyectos y enlaza a sus páginas individuales.
+- Cada proyecto tiene su propia carpeta dentro de proyectos.
+- Buba Shaka está en proyectos/proyecto-01/index.html.
+- Las evidencias de Buba Shaka se pueden guardar en proyectos/proyecto-01/evidencias.
+
+Edita los textos entre corchetes en las páginas de proyecto. Para añadir un proyecto, duplica una carpeta dentro de proyectos, actualiza su página y agrega una tarjeta con su enlace en proyectos/index.html.
+
+El botón para elegir archivos solo crea una vista previa local en el navegador. Para que otras personas vean las evidencias al visitar el sitio, los archivos deben publicarse junto a la página en un servicio de alojamiento web.
+
+Reci-Kids está en proyectos/proyecto-02/index.html. Su logotipo está en assets/recikids-logo.png y las evidencias se pueden organizar en proyectos/proyecto-02/evidencias.

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio de Creatividad, Actividad y Servicio del aula 4°D del COAR Cajamarca.">
+  <title>Portafolio CAS | Aula 4°D</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="site-header wrap">
+    <nav class="nav" aria-label="Navegación principal">
+      <a class="brand" href="index.html"><span>PORTAFOLIO CAS · 4°D</span></a>
+      <div class="nav-links"><a href="proyectos/index.html">Proyectos</a><a href="#galeria">Galería</a><a href="#sobre-cas">Sobre CAS</a></div>
+    </nav>
+  </header>
+  <main class="wrap">
+    <section class="cover" aria-labelledby="home-title">
+      <div class="cover-copy">
+        <p class="eyebrow">Creatividad · Actividad · Servicio</p>
+        <h1 id="home-title">Nuestro viaje CAS</h1>
+        <p>Un espacio para compartir procesos, aprendizajes y evidencias del aula 4°D del COAR Cajamarca, mientras crecemos creando, participando y sirviendo a nuestra comunidad.</p>
+        <div class="button-row"><a class="button" href="proyectos/index.html">Explorar el portafolio →</a><a class="button button--light" href="#sobre-cas">Conocer CAS</a></div>
+      </div>
+      <div class="cas-mark" aria-hidden="true">CAS</div>
+    </section>
+
+    <section id="galeria">
+      <div class="section-head"><p class="kicker">Portafolio visual</p><h2>Galería CAS</h2><p>Agrega fotos y míralas pasar en una cinta continua.</p></div>
+      <div class="photo-carousel" id="homeGallery">
+        <div class="ribbon-empty" id="ribbonEmpty"><span aria-hidden="true">＋</span><p>Aún no hay fotos. Agrega algunas para comenzar.</p></div>
+        <div class="ribbon-window" id="ribbonWindow" hidden>
+          <div class="ribbon-track" id="galleryTrack" aria-hidden="true"></div>
+        </div>
+        <div class="carousel-actions">
+          <input class="gallery-file-input" id="galleryInput" type="file" accept="image/*" multiple>
+          <label class="file-label" for="galleryInput">Agregar fotos</label>
+          <button class="gallery-toggle" id="galleryToggle" type="button" aria-pressed="false" hidden>Pausar cinta</button>
+          <button class="gallery-clear" id="galleryClear" type="button" hidden>Quitar todas</button>
+        </div>
+        <p class="hint" id="galleryNote">Las fotos se guardan en este navegador. Para mostrarlas a todos en una página publicada, habrá que subirlas junto con el sitio.</p>
+      </div>
+    </section>
+    <section id="sobre-cas">
+      <div class="section-head"><p class="kicker">Creatividad · Actividad · Servicio</p><h2>Aprender haciendo y compartiendo</h2><p>CAS nos invita a crear, participar activamente y aportar a nuestra comunidad.</p></div>
+      <div class="info-grid">
+        <article class="info-card"><h3>Creatividad</h3><p>Imaginamos propuestas y formas nuevas de expresarnos.</p></article>
+        <article class="info-card"><h3>Actividad</h3><p>Nos movemos, practicamos y aprendemos con otros.</p></article>
+        <article class="info-card"><h3>Servicio</h3><p>Ponemos nuestras capacidades al servicio de la comunidad.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-row"><span>Portafolio CAS · Aula 4°D · COAR Cajamarca</span><span class="footer-mark">CREATIVIDAD · ACTIVIDAD · SERVICIO</span></div></footer>
+  <script src="galeria.js"></script>
+</body>
+</html>
+
+
+
+
+
+
